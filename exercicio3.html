@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 03</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .layout {
+            display: flex;
+            gap: 16px;
+            padding: 16px;
+        }
+
+        nav {
+            width: 180px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            margin-bottom: 8px;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        article {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portal de Noticias do Jhonattan</h1>
+    </header>
+
+    <div class="layout">
+        <nav>
+            <h2>Categorias</h2>
+            <ul>
+                <li>Politica</li>
+                <li>Esporte</li>
+                <li>Tecnologia</li>
+            </ul>
+        </nav>
+
+        <main>
+            <article class="card destaque">
+                <h2>Noticia 1</h2>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae facilis autem nemo totam.
+                    Ratione expedita dolorem mollitia eligendi qui repudiandae quae dolor, nam, 
+                    cum facere nostrum ipsam necessitatibus consequatur sint.
+                </p>
+            </article>
+
+            <section class="secundarias">
+                <article class="card">
+                    <h3>Noticia 2</h3>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae facilis autem nemo totam.
+                        Ratione expedita dolorem mollitia eligendi qui repudiandae quae dolor, nam, 
+                        cum facere nostrum ipsam necessitatibus consequatur sint.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Noticia 3</h3>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae facilis autem nemo totam.
+                        Ratione expedita dolorem mollitia eligendi qui repudiandae quae dolor, nam, 
+                        cum facere nostrum ipsam necessitatibus consequatur sint.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Noticia 4</h3>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae facilis autem nemo totam.
+                        Ratione expedita dolorem mollitia eligendi qui repudiandae quae dolor, nam, 
+                        cum facere nostrum ipsam necessitatibus consequatur sint.
+                    </p>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
